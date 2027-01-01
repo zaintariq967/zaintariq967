@@ -1,93 +1,76 @@
-<h1 align="center">Zain Tariq</h1>
+<h1 align="center">Muhammad Zain Tariq</h1>
 
 <p align="center">
-  <b>AI/ML Engineer | Deep Learning | Computer Vision | RAG and Edge AI</b><br>
-  I build models and ship them as working apps, from training to a live demo.
+  <b>AI/ML Engineer · Agentic AI · Computer Vision · RAG · Cybersecurity</b><br>
+  Building under <b>MZTariq Works</b> — models shipped as real apps, from training to live demos.
 </p>
 
 <p align="center">
-  <a href="https://YOUR-PORTFOLIO-URL"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/mzaintariq967/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:zaintariq967@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
-<p align="center">
-  <img src="assets/status.svg" alt="Status: open to work as AI/ML Engineer (fresher). Skin lesion classifier 90.49% accuracy, 0.95 AUC-ROC. Spam detection 95% F1. FYDP 2nd place." width="900">
-</p>
-
 ---
 
-## Selected Work
-
-Click a project to see what it does, the result, and the links.
+## Selected work
 
 <details open>
-<summary><b>Skin Cancer Classification</b> &nbsp;|&nbsp; CNN, transfer learning &nbsp;|&nbsp; 90.49% accuracy</summary>
+<summary><b>Skin Cancer Classification</b> · CNN · 90.49% accuracy</summary>
 
 <br>
 
-Classifies skin lesions as benign or malignant on the HAM10000 dataset using ResNet50.
+Classifies skin lesions as benign or malignant on HAM10000 with ResNet50.
 
 - **Result:** 90.49% accuracy, 0.95 AUC-ROC
-- **Built with:** PyTorch, Torchvision, ResNet50, Streamlit
-
-[Code](https://github.com/zaintariq967/Skin-Cancer-Classification) &nbsp;|&nbsp; [Live demo](https://skin-cancer-classification-zain.streamlit.app/)
-
-</details>
-
-<details>
-<summary><b>Chat-Driven Object Detection</b> &nbsp;|&nbsp; YOLOv8, NLP &nbsp;|&nbsp; ask questions about a video</summary>
-
-<br>
-
-Detects objects in video with YOLOv8, then lets you ask plain-language questions about what was seen.
-
-- **Result:** Natural-language queries over detection results through a Flask web UI
-- **Built with:** YOLOv8, OpenCV, spaCy, Flask
-
-[Code](https://github.com/zaintariq967/AI-Chat-Driven-Object-Detection-Analysis-Assistant) &nbsp;|&nbsp; [Live demo](https://YOUR-DEMO-URL)
+- **Stack:** PyTorch, Torchvision, Streamlit
+- [Code](https://github.com/zaintariq967/Skin-Cancer-Classification) · [Live demo](https://skin-cancer-classification-zain.streamlit.app/)
 
 </details>
 
 <details>
-<summary><b>RAG Knowledge Chatbot</b> &nbsp;|&nbsp; LLM, FAISS &nbsp;|&nbsp; answers grounded in your documents</summary>
+<summary><b>IoT Network Anomaly Detection</b> · Isolation Forest, XGBoost · CICIoT2023</summary>
 
 <br>
 
-Retrieval-Augmented Generation chatbot over a structured knowledge base with a responsive web UI.
+End-to-end anomaly detection with severity levels, SQLite evidence, and a Streamlit investigation dashboard.
 
-- **Result:** Answers grounded in retrieved context rather than the model's guesses
-- **Built with:** GPT-OSS-120B on Groq, LangChain, FAISS, Tailwind
-
-[Code](https://github.com/zaintariq967/AI-powered-Corvit-Systems-chatbot) &nbsp;|&nbsp; [Live demo](https://YOUR-DEMO-URL)
+- **Stack:** scikit-learn, XGBoost, Streamlit
+- [Code](https://github.com/zaintariq967/AI-Powered-Network-Anomaly-Detection) · [Live demo](https://network-anamoly-detection-investigation-platform.streamlit.app/)
 
 </details>
 
 <details>
-<summary><b>Edge Computer Vision on Raspberry Pi 4</b> &nbsp;|&nbsp; real-time lane and object detection</summary>
+<summary><b>Chat-Driven Object Detection</b> · YOLOv8 + NLP</summary>
 
 <br>
 
-Runs a perception pipeline on a Raspberry Pi 4, detecting lanes and objects from a live camera feed.
+Detects objects in video, then answers plain-language questions about what was seen.
 
-- **Result:** Real-time inference on edge hardware
-- **Built with:** OpenCV, TensorFlow Lite, Picamera2
-
-[Code](https://github.com/zaintariq967/Vision-Based-Autonomous-Perception-System) &nbsp;|&nbsp; [Demo video](https://YOUR-DEMO-URL)
+- **Stack:** YOLOv8, OpenCV, spaCy, Flask
+- [Code](https://github.com/zaintariq967/AI-Chat-Driven-Object-Detection-Analysis-Assistant)
 
 </details>
 
 <details>
-<summary><b>CuRoCart</b> &nbsp;|&nbsp; IoT autonomous shopping cart &nbsp;|&nbsp; FYDP 2nd Position</summary>
+<summary><b>RAG Knowledge Chatbot</b> · FAISS + LLM</summary>
 
 <br>
 
-A smart shopping cart that follows the shopper, avoids obstacles, and bills items in real time through a Flutter app over Bluetooth.
+Document-grounded chatbot with a structured knowledge base and web UI (Corvit Systems).
 
-- **Result:** 2nd position, Final Year Design Project (FYDP), built with a team of three
-- **Built with:** Arduino Uno/Nano, HC-SR04 ultrasonic and IR sensors, load cell with HX711, HC-05/HC-06 Bluetooth, Flutter
+- **Stack:** LangChain, FAISS, Groq, Tailwind
+- [Code](https://github.com/zaintariq967/AI-powered-Corvit-Systems-chatbot)
 
-[Code](https://github.com/YOUR-USERNAME/REPO) &nbsp;|&nbsp; [Demo video](https://YOUR-DEMO-URL)
+</details>
+
+<details>
+<summary><b>Pakistan Agriculture Copilot</b> · RAG</summary>
+
+<br>
+
+Agriculture-focused RAG assistant: document processing, embeddings, FAISS retrieval, LLM answers.
+
+- [Code](https://github.com/zaintariq967/pakistan-agriculture-copilot)
 
 </details>
 
@@ -96,28 +79,22 @@ A smart shopping cart that follows the shopper, avoids obstacles, and bills item
 
 <br>
 
-- **[IoT Network Anomaly Detection](https://github.com/zaintariq967/AI-Powered-Network-Anomaly-Detection):** Isolation Forest and XGBoost on CICIoT2023 with a Streamlit dashboard
-- **[PilgrimAI Analytics](https://github.com/zaintariq967/PilgrimAI-Islamic-Pilgrimage-Analytics):** gradient boosting forecasts on 25+ years of pilgrimage data (R² = 0.8173)
-- **[Solar Panel Defect Detection](https://github.com/zaintariq967/Solar-Panel-Defect-Detection--And-Severity-Estimation-using-CNN):** CNN defect classification and severity estimation (VGG16, ResNet50)
-- **[Email Spam Detection](https://github.com/zaintariq967/Intelligent-Email-Spam-Detection-Using-Machine-Learning-and-Natural-Language-Processing):** TF-IDF classifier with a Gradio UI (95% F1)
-- **[Multi-Threaded TCP Chat Server](https://github.com/zaintariq967/Multi-Threaded-TCP-Chat-Server):** concurrent server in C with pthreads and sockets
+- [Driver Drowsiness Detection](https://github.com/zaintariq967/Driver-AI-Real-Time-Driver-Drowsiness-Detection) — EAR/MAR scoring from live camera
+- [GestureForge](https://github.com/zaintariq967/gestureforge) — privacy-first webcam gesture mouse control
+- [PilgrimAI Analytics](https://github.com/zaintariq967/PilgrimAI-Islamic-Pilgrimage-Analytics) — forecasts on 25+ years of pilgrimage data (R² = 0.8173)
+- [Email Spam Detection](https://github.com/zaintariq967/Intelligent-Email-Spam-Detection-Using-Machine-Learning-and-Natural-Language-Processing) — 95% F1 with Gradio UI
+- [Multi-Threaded TCP Chat Server](https://github.com/zaintariq967/Multi-Threaded-TCP-Chat-Server) — concurrent C sockets + pthreads
 
 </details>
 
 ---
 
-## Currently
-
-<p align="center">
-  <img src="assets/git-status.svg" alt="git status: live demos and a portfolio are staged; repo READMEs are being polished" width="900">
-</p>
-
----
-
 ## Stack
 
-Python, PyTorch, TensorFlow, Keras, OpenCV, YOLOv8, scikit-learn, LangChain, FAISS, Hugging Face, Flask, Streamlit, Gradio, Raspberry Pi, Arduino, C/C++.
+Python · PyTorch · TensorFlow · OpenCV · YOLOv8 · LangChain · FAISS · Hugging Face · Streamlit · Flask · Docker · Linux · ELK
 
 ## Open to
 
-Fresher roles in AI/ML engineering, computer vision, deep learning and GenAI. Reach me on [LinkedIn](https://www.linkedin.com/in/mzaintariq967/) or at [zaintariq967@gmail.com](mailto:zaintariq967@gmail.com).
+Internships and entry-level roles in AI/ML, Agentic/GenAI, cybersecurity/SOC, and systems — plus freelance builds under **MZTariq Works**.
+
+[LinkedIn](https://www.linkedin.com/in/mzaintariq967/) · [zaintariq967@gmail.com](mailto:zaintariq967@gmail.com)
